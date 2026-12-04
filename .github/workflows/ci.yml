@@ -117,7 +117,7 @@ jobs:
           name: unnix-${{ runner.arch }}-${{ runner.os }}
 
       - name: Install Nix
-        uses: cachix/install-nix-action@3dc140bfc76c49fbd4dd958429132e3746bcb086 # v31.11.5
+        uses: cachix/install-nix-action@382a9ed9481c7c1f94f68b72ef105b3417c73877 # v32.1.0
         if: matrix.with-nix
 
       # support for overlay mounts was added in bubblewrap 0.11.0
@@ -166,7 +166,7 @@ jobs:
           persist-credentials: false
 
       - name: Install Nix
-        uses: cachix/install-nix-action@3dc140bfc76c49fbd4dd958429132e3746bcb086 # v31.11.5
+        uses: cachix/install-nix-action@382a9ed9481c7c1f94f68b72ef105b3417c73877 # v32.1.0
 
       - name: Set up cachix
         uses: cachix/cachix-action@ae1cbf444b9889291590b7d87f4b676406df16aa # v17
